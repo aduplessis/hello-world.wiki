@@ -2,7 +2,7 @@
 
 ***
 
-`vbc
+```vba
 ''' Focus by Anton Du Plessis, copyright © 2019, all rights reserved.
 Option Private Module
 Option Explicit
@@ -35,4 +35,4 @@ Public LicenseAgreed As Boolean
 Public UserAgreed As String
 Public DateAgreed As Date
 Public DateFirstUsed As Date
-`
+```
